@@ -1,6 +1,6 @@
 # OctoAcme Project Management Processes
 
-This repository centralizes OctoAcme's project management workflows and collaborative process documentation. These guides help team members execute projects consistently, enable better onboarding, and reduce single-person dependency risks by capturing institutional knowledge as living, versioned artifacts.
+This repository centralizes OctoAcme's project management workflows and collaborative process documentation. These guides help team members execute projects consistently, enable better onboarding, and reduce single-person dependency risks by capturing institutional knowledge as living, versioned artifacts. 
 
 ## Overview
 
